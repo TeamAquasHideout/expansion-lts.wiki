@@ -13,9 +13,10 @@ This is a repository meant to help provide long term service for the different v
 Anything outside this scope will be backported at the maintainers' discretion.
 
 # What does the timeline look like for LTS?
-A new version of Expansion will be added for LTS every 4 minor versions. An LTS version will be serviced for up to three years, at which point it will be sunset. Kindly reference the image below.
+A new version of Expansion will be added for LTS every 5 minor versions. An LTS version will be serviced for up to three years (roughly 15 minor versions), at which point it will be sunset. Kindly reference the image below.
 
-<img width="976" height="293" alt="Screen Shot 2025-08-29 at 9 19 48 PM" src="https://github.com/user-attachments/assets/26235371-2374-401f-aec5-e445edb92898" />
+<img width="976" height="293" alt="Screen Shot 2025-08-30 at 1 00 12 AM" src="https://github.com/user-attachments/assets/87bdef5e-8a98-46ed-8fa7-023304b46fe7" />
+
 
 # Who the hell are you?
 Maintainers:
