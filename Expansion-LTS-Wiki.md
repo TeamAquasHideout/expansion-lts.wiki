@@ -5,7 +5,7 @@ This is a repository meant to help provide long term service for the different v
 
 # What gets backported?
 * **Bugfixes** - Any bugfixes that are made, without porting in refactors as much as possible.
-* **Missing animations** - Animations that aren't present in 
+* **Missing animations** - Animations that aren't present in the LTS version that is present in latter versions.
 * **Tests** - Any TODO tests that were not present in previous versions.
 * **pret upstream** - each branch will regularly update for pret's upstream changes.
 * **Developer QOL** - any changes meant for developer QOL. Examples include [PR #7560](https://github.com/rh-hideout/pokeemerald-expansion/pull/7560)
