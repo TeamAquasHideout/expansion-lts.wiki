@@ -8,7 +8,6 @@ This is a repository meant to help provide long term service for the different v
 * **Missing animations** - Animations that aren't present in the LTS version that is present in latter versions.
 * **Tests** - Any TODO tests that were not present in previous versions.
 * **pret upstream** - changes from pret will pulled on a case by case basis.
-* **Developer QOL** - any changes meant for developer QOL. Examples include [PR #7560](https://github.com/rh-hideout/pokeemerald-expansion/pull/7560)
 
 Anything outside this scope will be backported at the maintainers' discretion.
 
