@@ -20,5 +20,5 @@ A new version of Expansion will be added for LTS every 5 minor versions. An LTS 
 
 # Who the hell are you?
 Maintainers:
-- rubyraven
-- iriv24
+- ruby.raven on Discord
+- iriv24 on Discord
