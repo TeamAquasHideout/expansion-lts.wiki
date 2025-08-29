@@ -5,10 +5,11 @@ This is a repository meant to help provide long term service for the different v
 
 # What gets backported?
 * **Bugfixes** - Any bugfixes that are made, without porting in refactors as much as possible.
+* **Missing animations** - Animations that aren't present in 
 * **Tests** - Any TODO tests that were not present in previous versions.
 * **pret upstream** - each branch will regularly update for pret's upstream changes.
 
-This list above will be edited at the maintainer's discretion.
+Anything outside this scope will be backported at the maintainers' discretion.
 
 # What does the timeline look like for LTS?
 A new version of Expansion will be added for LTS every 4 minor versions. An LTS version will be serviced for up to three years, at which point it will be sunset. Kindly reference the image below.
@@ -18,3 +19,4 @@ A new version of Expansion will be added for LTS every 4 minor versions. An LTS 
 # Who the hell are you?
 Maintainers:
 - rubyraven
+- iriv24
