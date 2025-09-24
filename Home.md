@@ -8,6 +8,17 @@ This is a repository meant to help provide long term service for the different v
 * **Missing animations** - Animations that aren't present in the LTS version that is present in latter versions.
 * **Tests** - Any TODO tests that were not present in previous versions.
 * **pret upstream** - changes from pret will pulled on a case by case basis.
+<!---
+Notes from Alex:
+
+I wouldn't port any tests unless they are part of a bugfix
+ideally the workflow should be as simple as possible to prevent burn out
+`new bugfix in expansion -> merge into the LTS branch -> wait for next bugfix`
+with tests you will have to scan each PR because they are added randomly and we don't mention that tests were added because it's a given
+
+
+alternatively you could just copy the whole test folder once per month 
+--->
 
 Anything outside this scope will be backported at the maintainers' discretion.
 
