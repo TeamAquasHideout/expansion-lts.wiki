@@ -6,8 +6,8 @@ In a battle with two trainers on one side, player partner or opponentB occupy pa
 
 |Left Side| Right Side|
 |:----:|:----:|
-| opponentLeft<br>0-2| opponentRight<br>3-5 |
-| playerLeft<br>0-2| playerRight<br>3-5 |
+| opponentLeft(opponentA)<br>0-2| opponentRight(opponentB)<br>3-5 |
+| playerLeft(player)<br>0-2| playerRight(player partner)<br>3-5 |
 
 ## 1.16
 Starting in 1.16, with 12v12 support, each battler's party index is `0-5`.
